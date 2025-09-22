@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oscar Chinonso – Self Introduction</title>
+  <meta name="description" content="Personal introduction site created with Generative AI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0b0f17; --card:#0f1522; --muted:#93a1b5; --text:#e7edf7; --pri:#6ea8ff; --acc:#8ef3c5; --ring:#26446d;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    img{display:block;max-width:100%}
+    .wrap{max-width:1120px;margin:auto;padding:28px}
+    header{position:relative;overflow:hidden;border:1px solid #1a2436;background:linear-gradient(180deg,#0c1220,rgba(12,18,32,.6));border-radius:28px;padding:32px}
+    .badge{display:inline-flex;gap:10px;align-items:center;background:rgba(110,168,255,.12);border:1px solid #274978;padding:8px 12px;border-radius:999px;color:#cfe1ff;font-weight:600}
+    h1{font-size:42px;line-height:1.1;margin:14px 0 10px}
+    .lead{font-size:18px;color:var(--muted);max-width:70ch}
+    .cta{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:12px 18px;border-radius:14px;border:1px solid #254268;background:#11203a;color:#e6f0ff;font-weight:700;box-shadow:0 0 0 0 var(--ring);transition:.2s}
+    .btn:hover{transform:translateY(-1px);box-shadow:0 0 0 6px rgba(110,168,255,.1)}
+    .btn.primary{background:linear-gradient(135deg,#6ea8ff,#8ef3c5);color:#0b1320;border:none}
+    .grid{display:grid;gap:18px;margin-top:26px}
+    @media(min-width:900px){.grid{grid-template-columns:1.2fr .8fr;align-items:center}}
+    section{margin-top:28px}
+    h2{font-size:26px;margin:0 0 14px}
+    .card{background:var(--card);border:1px solid #1a2436;border-radius:22px;padding:22px}
+    .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .kpi{background:#0d1322;border:1px solid #1b2a44;border-radius:16px;padding:16px;text-align:center}
+    .kpi strong{font-size:22px}
+    .list{display:grid;gap:12px}
+    .pill{display:inline-block;background:#0e1a2c;border:1px solid #1e3559;padding:8px 12px;border-radius:999px;color:#c7d8f6}
+    footer{opacity:.8;margin-top:26px;text-align:center}
+    .blob{position:absolute;inset:auto -120px -120px auto;width:360px;height:360px;filter:blur(24px);opacity:.5}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <svg class="blob" viewBox="0 0 600 600" aria-hidden="true">
+        <defs>
+          <linearGradient id="g" x1="0" x2="1">
+            <stop offset="0" stop-color="#6ea8ff"/><stop offset="1" stop-color="#8ef3c5"/>
+          </linearGradient>
+        </defs>
+        <path fill="url(#g)">
+          <animate attributeName="d" dur="14s" repeatCount="indefinite" values="
+          M426,319Q410,438,304,477Q198,516,138,408Q78,300,130,192Q182,84,302,99Q422,114,433,207Q444,300,426,319Z;
+          M422,306Q405,412,297,463Q189,514,136,407Q83,300,137,197Q191,94,309,96Q427,98,434,199Q441,300,422,306Z;
+          M426,319Q410,438,304,477Q198,516,138,408Q78,300,130,192Q182,84,302,99Q422,114,433,207Q444,300,426,319Z"/>
+        </path>
+      </svg>
+      <span class="badge">🚀 Self-Introduction • Built with Generative AI</span>
+      <h1>Hi, I’m <span style="background:linear-gradient(135deg,#6ea8ff,#8ef3c5);-webkit-background-clip:text;background-clip:text;color:transparent">Oscar Chinonso</span></h1>
+      <p class="lead">AI and Big Data major & tech-driven builder in South Korea. I’m passionate about Generative AI, data-driven products, and turning creative ideas into professional solutions. I focus on coding, analytics, and problem-solving, with strong teamwork and communication skills. My vision is to use technology to improve businesses and create innovative tools that are practical and impactful.</p>
+      <div class="cta">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn" href="#projects">See projects</a>
+      </div>
+    </header>
+
+    <section class="grid" id="about">
+      <div class="card">
+        <h2>About Me</h2>
+        <p>
+          I am an <strong>AI and Big Data</strong> student with a strong interest in applying advanced analytics, machine learning, and coding to solve practical problems. My background combines technical skills with creativity, allowing me to design data-driven solutions that are both innovative and useful. I am committed to continuous learning and professional growth, and I aim to contribute to projects that leverage technology for meaningful impact. My professional strengths include coding, data analysis, teamwork, and clear communication.
+        </p>
+      </div>
+      <div class="card">
+        <h2>Quick Facts</h2>
+        <div class="list">
+          <span class="pill">📍 Based in South Korea</span>
+          <span class="pill">🎓 AI and Big Data major</span>
+          <span class="pill">💻 Coding & Web Development</span>
+          <span class="pill">📊 Data Analysis & Visualization</span>
+          <span class="pill">🤝 Teamwork & Communication</span>
+          <span class="pill">🚀 Passion for Innovation</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="card">
+      <h2>Highlighted Projects</h2>
+      <div class="list">
+        <div>
+          <strong>MediQAre (QA Assistant)</strong> — Concept for a healthcare QA helper that blends
+          checklists with AI reasoning to make reporting faster.
+        </div>
+        <div>
+          <strong>SwiftSend (FinTech)</strong> — Simple idea for a global P2P remittance app.
+        </div>
+        <div>
+          <strong>Study Toolkit</strong> — Tools that summarize notes, generate quizzes, and track progress.
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="card">
+      <h2>AI Image Gallery</h2>
+      <p class="lead" style="font-size:15px">These abstract images are <em>AI-generated</em> to show my interests.</p>
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px">
+        <svg viewBox="0 0 200 160" aria-label="Abstract network" style="background:#0c1424;border:1px solid #1a2436;border-radius:12px">
+          <g fill="none" stroke="#6ea8ff" stroke-width="2">
+            <circle cx="40" cy="80" r="18"/>
+            <circle cx="100" cy="60" r="28"/>
+            <circle cx="160" cy="90" r="18"/>
+            <path d="M58 80 L72 70 L72 50 L100 60"/>
+            <path d="M128 60 L145 75 L160 90"/>
+          </g>
+        </svg>
+        <svg viewBox="0 0 200 160" aria-label="Growth curve" style="background:#0c1424;border:1px solid #1a2436;border-radius:12px">
+          <polyline fill="none" stroke="#8ef3c5" stroke-width="3" points="10,140 50,120 90,100 130,70 170,50"/>
+          <circle cx="170" cy="50" r="5" fill="#8ef3c5"/>
+        </svg>
+        <svg viewBox="0 0 200 160" aria-label="Creative spark" style="background:#0c1424;border:1px solid #1a2436;border-radius:12px">
+          <defs><radialGradient id="p" cx="50%" cy="50%" r="60%"><stop offset="0%" stop-color="#fff"/><stop offset="100%" stop-color="#6ea8ff"/></radialGradient></defs>
+          <circle cx="100" cy="80" r="46" fill="url(#p)" opacity=".35"/>
+          <path d="M70 96 Q100 30 130 96" fill="none" stroke="#6ea8ff" stroke-width="3"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:oscar@example.com">oscar@example.com</a> • Phone: 010-5853-0810</p>
+      <form onsubmit="event.preventDefault(); this.reset(); alert('Thanks! I\'ll be in touch.');" style="display:grid;gap:12px;max-width:520px">
+        <input required placeholder="Your name" style="padding:12px 14px;border-radius:12px;border:1px solid #274978;background:#0e1a2c;color:#dce8ff"/>
+        <input required type="email" placeholder="Your email" style="padding:12px 14px;border-radius:12px;border:1px solid #274978;background:#0e1a2c;color:#dce8ff"/>
+        <textarea required rows="5" placeholder="Message" style="padding:12px 14px;border-radius:12px;border:1px solid #274978;background:#0e1a2c;color:#dce8ff"></textarea>
+        <button class="btn primary" style="width:max-content">Send</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>© <span id="y"></span> Oscar Chinonso • Built with Generative AI</p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
